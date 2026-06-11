@@ -1,0 +1,10 @@
+{
+  "name": "BrandYear",
+  "short_name": "BrandYear",
+  "description": "Free branded festival creatives for Indian small businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0a12",
+  "theme_color": "#0d0a12",
+  "icons": []
+}

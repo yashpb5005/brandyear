@@ -1,0 +1,23 @@
+# BrandYear robots.txt
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search crawlers (ChatGPT Search, Perplexity, Google AI, Gemini, etc.)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://brandyear.in/sitemap.xml

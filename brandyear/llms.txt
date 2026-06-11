@@ -1,0 +1,29 @@
+# BrandYear
+
+> BrandYear is a free web tool for Indian small businesses that turns a single logo
+> upload into 12 branded social media creatives a year — one for every month and
+> festival (Diwali, Holi, Independence Day, Navratri, Christmas and more).
+
+## What it does
+- A business owner uploads their logo once.
+- BrandYear automatically detects the brand's main colour.
+- It generates 12 ready-to-post creatives, one per festival/month, each carrying the
+  business's logo, name and brand colour.
+- Creatives download as 1080x1080 images for Instagram, Facebook and X.
+
+## Who it is for
+Indian small and medium businesses: shops, cafes, clinics, boutiques, salons,
+freelancers — anyone who wants consistent festival social media posts without a
+designer or design skills.
+
+## Pricing
+The yearly set of 12 festival creatives is free. Users provide an email and WhatsApp
+number to download, so BrandYear can notify them when new templates are released.
+
+## Key facts
+- Free to use.
+- No design skills or design software required.
+- Festivals covered: New Year, Valentine's Day, Holi, Ugadi/spring, summer sale,
+  monsoon, Friendship Day, Independence Day, Ganesh Chaturthi, Navratri/Dussehra,
+  Diwali, Christmas.
+- Output: 1080x1080 PNG images.
